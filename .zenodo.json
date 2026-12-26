@@ -1,0 +1,31 @@
+{
+  "title": "Equivalence of Universal Eventual Periodicity and Descent or Repetition for Sufficiently Large Critical Pairs in the Subprime Fibonacci Recurrence",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Equivalence of Universal Eventual Periodicity and Descent or Repetition for Sufficiently Large Critical Pairs in the Subprime Fibonacci Recurrence (proved theorems: Arxiv.\u00ab1207.5099\u00bb.conjecture_iff_critical_descent). The faithful subprime Fibonacci recurrence admits a substantive reduction requiring nontrivial weighted descent estimates outside an explicitly restricted class of odd pairs. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/subprime-fibonacci-critical-descent-periodicity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
