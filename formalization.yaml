@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Equivalence of Universal Eventual Periodicity and Descent or Repetition for Sufficiently Large Critical Pairs in the Subprime Fibonacci Recurrence"
-  description: "Machine-checked Lean 4.37.1 formalization of Equivalence of Universal Eventual Periodicity and Descent or Repetition for Sufficiently Large Critical Pairs in the Subprime Fibonacci Recurrence (proved theorems: Arxiv.«1207.5099».conjecture_iff_critical_descent). The faithful subprime Fibonacci recurrence admits a substantive reduction requiring nontrivial weighted descent estimates outside an explicitly restricted class of odd pairs. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
+  description: "Machine-checked Lean 4.37.1 formalization of Equivalence of Universal Eventual Periodicity and Descent or Repetition for Sufficiently Large Critical Pairs in the Subprime Fibonacci Recurrence (proved theorems: Arxiv1207_5099.conjecture_iff_critical_descent). The faithful subprime Fibonacci recurrence admits a substantive reduction requiring nontrivial weighted descent estimates outside an explicitly restricted class of odd pairs. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
   authors:
     - "Aleksei Voskresenskii"
   license: "Apache-2.0"
@@ -28,7 +28,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Complete sorry-free Lean 4.37.1 formalization of Arxiv.«1207.5099».conjecture_iff_critical_descent using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound]."
+  scope: "Complete sorry-free Lean 4.37.1 formalization of Arxiv1207_5099.conjecture_iff_critical_descent using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound]."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -65,8 +65,8 @@ review:
 alignment:
   namespace: ""
   statements:
-    - source: "Main Theorem (Arxiv.«1207.5099».conjecture_iff_critical_descent)"
-      lean: "Arxiv.«1207.5099».conjecture_iff_critical_descent"
+    - source: "Main Theorem (Arxiv1207_5099.conjecture_iff_critical_descent)"
+      lean: "Arxiv1207_5099.conjecture_iff_critical_descent"
       module: "Solution"
       status: "proved"
       note: "Machine-checked sorry-free proof in Lean 4.37.1."

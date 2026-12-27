@@ -6,7 +6,7 @@ public import Mathlib.Tactic
 
 @[expose] public section
 
-namespace Arxiv.«1207.5099»
+namespace Arxiv1207_5099
 
 def subprimePart (n : ℕ) : ℕ :=
   if n < 2 then n else if n.Prime then n else n / n.minFac
@@ -47,4 +47,4 @@ theorem conjecture_iff_critical_descent :
       DescentOrRepeat x y) := by
   sorry
 
-end Arxiv.«1207.5099»
+end Arxiv1207_5099

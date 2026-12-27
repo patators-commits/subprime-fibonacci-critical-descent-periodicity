@@ -7,7 +7,7 @@ public import Mathlib.Tactic
 
 @[expose] public section
 
-namespace Arxiv.«1207.5099»
+namespace Arxiv1207_5099
 
 lemma odd_spec {n : ℕ} (hn : 2 ≤ n) (ho : n % 2 = 1) :
     subprimePart n % 2 = 1 ∧
@@ -286,4 +286,4 @@ theorem conjecture_iff_critical_descent :
       have hz : P z.1 z.2 := ⟨j + i, by omega, hshift j⟩
       exact (not_lt_of_ge (hmin z.1 z.2 hz ho₁ ho₂)) hlt
 
-end Arxiv.«1207.5099»
+end Arxiv1207_5099
