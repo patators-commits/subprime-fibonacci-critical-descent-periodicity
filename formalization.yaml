@@ -21,7 +21,7 @@ sources:
     id: "arXiv:1207.5099"
     type: "preprint"
     location: "Problem specification"
-    relationship: "extends"
+    relationship: "independently-proves"
     author_endorsement: "not-contacted"
     note: "Formalized and verified in Lean 4.37.1 with Clean-Room Sol and Paradox/Mutation verification."
 
